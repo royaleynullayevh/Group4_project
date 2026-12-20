@@ -1,0 +1,14 @@
+QRUP 4 — KREDİT VƏ ƏMANƏT MÜQAYİSƏSİ
+
+1. Məqsəd və məlumat: 49 ilkin qeyd, 6 uydurma bank; rəqəmlər real banklara aid deyil və maliyyə məsləhəti deyil.
+2. Yoxlama və təmizləmə: 1 təkrar silindi; məhsul yazılışları normallaşdırıldı; 1 boş minimum eyni bank/məhsulun medianı ilə dolduruldu; 1 qeyri-real faizli sətir tapıldı, cəmi 1 yararsız sətir çıxarıldı. Təmiz məlumat: 47 sətir; kredit 23, əmanət 24.
+3. 5000 AZN, 24 ay kredit: ən aşağı aylıq ödəniş Bank E — illik 10.00%, ayda 230.72 AZN, ümumi artıq ödəniş 537.39 AZN. Müqayisəyə yalnız 5000 AZN-i minimum şərtinə uyğun banklar daxildir.
+4. 3000 AZN, 12 ay əmanət: ən yüksək qazanc Bank C — illik 9.70%, qazanc 304.29 AZN, yekun məbləğ 3304.29 AZN. Faiz aylıq kapitallaşdırılıb.
+5. Müddət və ümumi xərc: eyni 10.5% illik faizdə 5000 AZN kreditin aylıq ödənişi 12 ayda 440.74 AZN, 48 ayda 128.02 AZN-dir; artıq ödəniş müvafiq olaraq 288.92 və 1144.81 AZN olur. Müddət uzandıqca aylıq ödəniş azalır, lakin ümumi faiz xərci artır.
+6. Sadə model (bütün təmiz sətirlər, təlim nəticələri): +12 ay kredit faizini +0.285, əmanət faizini +0.327 faiz bəndi dəyişdirir. Kredit MAE/R² 0.997/0.066 (orta-faiz bazası MAE 1.047); əmanət 0.714/0.114 (baza MAE 0.787). Yəni müddət kredit faizinin dəyişkənliyinin 7%, əmanətin 11% hissəsini izah edir; qalanı banklar arasındakı fərqdir (bənd 7-də bank əlavə olunur).
+7. Məhdudiyyətlər: təmiz sətirlər kredit/əmanət üçün 23/24; nümunə kiçikdir və nəticələr ümumiləşdirilə bilməz. Bank one-hot əlavə ediləndə MAE kreditdə 0.997-dən 0.065-ə, əmanətdə 0.714-dən 0.101-ə düşür: bank kimliyi əlavə izah verir, amma bu nümunə onun müddətdən vacib olduğunu sübut etmir. Yüksək faizli əmanət hər müddət/məbləğ üçün ən yaxşı deyil. Annuitet və aylıq kapitalizasiya sadələşdirilib; komissiya, vergi, əlavə ödəniş və erkən bağlanma nəzərə alınmayıb.
+
+Qrafiklərin nəticələri: Kredit: ən yüksək faiz Bank C, ən aşağı Bank E bankındadır; 6 bankın 6-də müddət uzandıqca faiz artır. Əmanət: ən yüksək faiz Bank C, ən aşağı Bank D bankındadır; 6 bankın 6-də müddət uzandıqca faiz artır. 24 ayda ən aşağı kredit faizi Bank E (10.0%), ən yüksəyi Bank C (13.6%); fərq 3.6 faiz bəndi.
+
+İstifadə: Python kitabının 6–13, 17, 19, 21-ci fəsilləri; pandas documentation (pandas.pydata.org); scikit-learn LinearRegression documentation (scikit-learn.org).
+AI alətindən istifadə: Copilot layihə kodunun ilkin qurulması, təmizləmə və hesabatın avtomatlaşdırılmasında istifadə edilib; nəticələr skriptlə hesablanıb.
